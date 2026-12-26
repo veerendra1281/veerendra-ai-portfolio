@@ -31,3 +31,9 @@ Search the files for these placeholders and replace them:
 - Add your resume PDF to this folder and add a visible resume link if desired.
 
 The portfolio intentionally does not claim cloud-platform operations or production deployment experience. Add only skills and project details you can confidently discuss in an interview.
+
+## Role focus
+This portfolio is positioned for GenAI Developer, Data Engineer, Data Analyst, Data Scientist and ML Engineer opportunities.
+
+## Deploy on Vercel
+Keep `index.html`, `styles.css`, `script.js`, and the `assets/` directory at the repository root. The resume should be at `assets/Veerendra_Lakavath_Resume.pdf`; certificate PDFs should be in `assets/certificates/`. Import the GitHub repository in Vercel with the Other preset and no build command.
